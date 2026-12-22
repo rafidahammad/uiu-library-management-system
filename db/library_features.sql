@@ -1,0 +1,2 @@
+-- Feature tables are included in the final db/jnv .sql export.
+-- Do not execute this file separately.

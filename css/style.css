@@ -1,0 +1,986 @@
+/* ===========================
+   UIU Gallery Slider
+=========================== */
+
+.pull-center{
+    width:100%;
+    text-align:center;
+}
+
+.pix_diapo{
+    width:960px;
+    height:420px;
+    margin:20px auto;
+    overflow:hidden;
+    position:relative;
+    background:#fff;
+    border-radius:8px;
+    box-shadow:0 3px 10px rgba(0,0,0,.3);
+}
+
+.pix_diapo > div{
+    width:100%;
+    height:100%;
+    position:absolute;
+    top:0;
+    left:0;
+    display:none;
+}
+
+.pix_diapo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+.pix_relativize{
+    width:100%;
+    height:100%;
+    overflow:hidden;
+}
+
+.imgFake{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+#pix_pag{
+    width:960px;
+    margin:10px auto;
+    text-align:center;
+}
+
+#pix_pag_ul{
+    display:inline-block;
+    margin:0;
+    padding:0;
+}
+
+#pix_pag_ul li{
+    display:inline-block;
+    list-style:none;
+    margin:0 5px;
+}
+
+/* Hide popup thumbnails */
+.pix_thumb,
+.thumb_arrow{
+    display:none !important;
+}
+
+@media (max-width:991px){
+
+    .pix_diapo{
+        width:100%;
+        height:300px;
+    }
+
+    .pix_diapo img{
+        width:100%;
+        height:100%;
+    }
+
+    #pix_pag{
+        width:100%;
+    }
+}
+/* ===========================
+   UIU HOME PAGE
+=========================== */
+
+.header{
+    background:#fff;
+    padding:15px 0;
+    margin:0;
+    text-align:center;
+    border-bottom:2px solid #F58220;
+}
+
+.stilogo{
+    display:block;
+    width:100%;
+    max-width:1000px;
+    height:auto;
+    margin:0 auto;
+}
+
+.alert-warning{
+    margin:20px 0;
+    padding:15px 20px;
+    background:#F58220;
+    color:#fff;
+    border:none;
+    border-radius:5px;
+    font-size:26px;
+    font-weight:700;
+    overflow:hidden;
+}
+
+.alert-warning .pull-right{
+    font-size:20px;
+    font-weight:600;
+}.hero-unit{
+
+    background:#fff;
+
+    padding:30px;
+
+    border-radius:8px;
+
+    box-shadow:0 2px 8px rgba(0,0,0,.15);
+
+}
+
+.hero-unit p{
+
+    font-size:17px;
+
+    line-height:30px;
+
+    text-align:justify;
+
+}
+/* ======================================
+   UIU NAVBAR
+====================================== */
+
+.navbar-inner{
+    background:#F58220 !important;
+    background-image:none !important;
+    border:none !important;
+}
+
+.navbar .nav > li > a{
+    color:#ffffff !important;
+    font-size:16px;
+    font-weight:bold;
+    padding:15px 20px;
+}
+
+.navbar .nav > li > a:hover{
+    background:#d96a00 !important;
+    color:#ffffff !important;
+}
+
+.navbar .nav > .active > a,
+.navbar .nav > .active > a:hover{
+    background:#cc5f00 !important;
+    color:#ffffff !important;
+}
+
+.navbar{
+    box-shadow:0 2px 8px rgba(0,0,0,.25);
+}
+/* ==========================
+   UIU FOOTER
+========================== */
+
+.footer{
+
+    background:#ffffff;
+
+    margin-top:40px;
+
+    border-top:5px solid #F58220;
+
+    padding:20px 0;
+
+}
+
+.footer a{
+
+    color:#F58220;
+
+    text-decoration:none;
+
+}
+
+.footer a:hover{
+
+    color:#D96A00;
+
+}
+
+.footer h3{
+
+    font-weight:bold;
+
+}
+
+.footer p{
+
+    margin:6px 0;
+
+}
+/* ==========================
+   UIU GALLERY
+========================== */
+
+.da-thumbs{
+    width:100%;
+    margin:auto;
+    text-align:center;
+}
+
+.da-thumbs li{
+    width:280px;
+    height:180px;
+    overflow:hidden;
+    border-radius:8px;
+    margin:10px;
+    transition:.3s;
+}
+
+.da-thumbs li:hover{
+    transform:scale(1.03);
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+
+.da-thumbs img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.da-thumbs span{
+    font-size:15px;
+    font-weight:bold;
+}
+/* ===============================
+   CONTACT PAGE
+================================ */
+
+.table th{
+    background:#F58220;
+    color:#fff;
+}
+
+.table td{
+    font-size:15px;
+}
+
+.table a{
+    color:#F58220;
+    font-weight:bold;
+}
+
+.table a:hover{
+    color:#d96a00;
+}
+/* ===========================
+   UIU LOGIN
+=========================== */
+
+.login{
+
+    width:500px;
+
+    margin:20px auto;
+
+    background:#fff;
+
+    padding:30px;
+
+    border-radius:10px;
+
+    box-shadow:0 4px 15px rgba(0,0,0,.2);
+
+}
+
+.log_txt{
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+}
+
+.log_txt h3{
+
+    color:#F58220;
+
+    font-weight:bold;
+
+}
+
+.login input{
+
+    width:260px;
+
+    height:36px;
+
+    font-size:15px;
+
+}
+
+.btn-warning{
+
+    background:#F58220;
+
+    border:none;
+
+    color:#fff;
+
+}
+
+.btn-warning:hover{
+
+    background:#d96a00;
+
+}
+/* ===========================
+   UIU DASHBOARD
+=========================== */
+
+.dashboard-box{
+
+    background:#ffffff;
+
+    border-top:5px solid #F58220;
+
+    padding:20px;
+
+    margin-bottom:20px;
+
+    border-radius:8px;
+
+    text-align:center;
+
+    box-shadow:0 3px 10px rgba(0,0,0,.15);
+
+    transition:.3s;
+
+}
+
+.dashboard-box:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.25);
+
+}
+
+.dashboard-box h4{
+
+    color:#F58220;
+
+    margin-bottom:15px;
+
+    font-weight:bold;
+
+}
+
+.dashboard-box p{
+
+    color:#555;
+
+    font-size:14px;
+
+}
+/* ===================================
+   UIU ADMIN NAVBAR
+=================================== */
+
+.navbar-inner{
+
+    background:#F58220 !important;
+
+    background-image:none !important;
+
+    border:none !important;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.25);
+
+}
+
+.navbar .nav > li > a{
+
+    color:#fff !important;
+
+    font-weight:bold;
+
+    font-size:15px;
+
+    padding:15px 18px;
+
+}
+
+.navbar .nav > li > a:hover{
+
+    background:#d96a00 !important;
+
+    color:#fff !important;
+
+}
+
+.navbar .nav > .active > a{
+
+    background:#c85b00 !important;
+
+    color:#fff !important;
+
+}
+
+.admin a{
+
+    color:#fff !important;
+
+    font-weight:bold;
+
+    padding:15px;
+
+    display:block;
+
+}
+
+.admin a:hover{
+
+    color:#fff !important;
+
+    background:#d96a00;
+
+    text-decoration:none;
+
+}
+/* ===========================
+   UIU BOOK TABLE
+=========================== */
+
+.table thead{
+
+    background:#F58220;
+
+}
+
+.table thead th{
+
+    color:#fff;
+
+    text-align:center;
+
+}
+
+.table tbody td{
+
+    vertical-align:middle;
+
+}
+
+.table tbody tr:hover{
+
+    background:#fff7ef;
+
+}
+
+.title h1{
+
+    color:#F58220;
+
+    font-weight:bold;
+
+}
+
+.btn-warning{
+
+    background:#F58220 !important;
+
+    border-color:#F58220 !important;
+
+    color:#fff !important;
+
+}
+
+.btn-warning:hover{
+
+    background:#d96a00 !important;
+
+}
+/* UIU Forms */
+
+.well{
+
+    border-radius:10px;
+
+    background:#ffffff;
+
+    border-top:5px solid #F58220;
+
+    box-shadow:0 3px 10px rgba(0,0,0,.10);
+
+}
+
+.control-label{
+
+    font-weight:bold;
+
+}
+
+input[type=text],
+input[type=number],
+select{
+
+    height:34px;
+
+}
+
+.btn-warning{
+
+    background:#F58220 !important;
+
+    border-color:#F58220 !important;
+
+    color:#fff !important;
+
+}
+
+.btn-warning:hover{
+
+    background:#d96a00 !important;
+
+}
+/* ============================
+   UIU Books Table Theme
+============================ */
+
+table.dataTable thead th,
+table.table thead th,
+#example thead th{
+
+    background:#F58220 !important;
+    background-image:none !important;
+
+    color:#ffffff !important;
+
+    border:1px solid #e17000 !important;
+
+    font-weight:bold;
+
+    text-align:center;
+
+    padding:12px 8px;
+}
+
+/* Remove blue highlight behind text */
+
+table.dataTable thead th span,
+table.table thead th span,
+#example thead th span{
+
+    background:none !important;
+
+    color:#fff !important;
+
+}
+
+/* Table body */
+
+#example tbody td{
+
+    vertical-align:middle;
+
+    padding:10px;
+
+}
+
+/* Hover */
+
+#example tbody tr:hover{
+
+    background:#fff7ef;
+
+}
+
+/* Search box */
+
+.dataTables_filter input{
+
+    border:2px solid #F58220;
+
+    border-radius:6px;
+
+    padding:6px 10px;
+
+}
+
+/* Records dropdown */
+
+.dataTables_length select{
+
+    border:2px solid #F58220;
+
+    border-radius:6px;
+
+}
+
+/* Pagination */
+
+.paginate_enabled_next,
+.paginate_enabled_previous,
+.paginate_button{
+
+    color:#F58220 !important;
+
+}
+
+/* Buttons */
+
+.btn-default,
+.btn-warning{
+
+    background:#F58220 !important;
+
+    color:#fff !important;
+
+    border:none !important;
+
+}
+
+.btn-default:hover,
+.btn-warning:hover{
+
+    background:#d86d00 !important;
+
+}
+/* ===== Fix Books Table Header ===== */
+
+#example thead th,
+table.dataTable thead th,
+.table thead th{
+    background: #F58220 !important;
+    background-image: none !important;
+    color: #FFFFFF !important;
+    text-shadow: none !important;
+    font-weight: bold !important;
+    border: 1px solid #d96a00 !important;
+}
+
+#example thead th *,
+table.dataTable thead th *,
+.table thead th *{
+    background: transparent !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+/* =====================================================
+   UIU LIBRARY CUSTOM THEME
+===================================================== */
+
+/* Background */
+body{
+    background:#f5f6fa;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* Navbar */
+
+.navbar-inner{
+    background:#F58220 !important;
+    background-image:none !important;
+    border:none !important;
+}
+
+.navbar .nav>li>a{
+    color:#fff !important;
+    font-weight:bold;
+}
+
+.navbar .nav>.active>a,
+.navbar .nav>li>a:hover{
+    background:#d86d00 !important;
+    color:#fff !important;
+}
+
+/* Titles */
+
+.title h1{
+    color:#F58220;
+    font-weight:bold;
+}
+
+/* Buttons */
+
+.btn-warning,
+.btn-default{
+    background:#F58220 !important;
+    color:#fff !important;
+    border:none !important;
+}
+
+.btn-warning:hover,
+.btn-default:hover{
+    background:#d86d00 !important;
+}
+
+/* DataTables */
+
+.dataTables_filter input,
+.dataTables_length select{
+    border:1px solid #F58220;
+    border-radius:4px;
+}
+
+/* Table */
+
+.table{
+    background:#fff;
+}
+
+.table thead tr{
+    background:#F58220 !important;
+}
+
+.table thead th{
+    background:#F58220 !important;
+    background-image:none !important;
+    color:#fff !important;
+    text-shadow:none !important;
+    border:1px solid #d96a00 !important;
+    text-align:center;
+    vertical-align:middle;
+}
+
+/* Remove blue DataTables sorting background */
+
+table.dataTable thead .sorting,
+table.dataTable thead .sorting_asc,
+table.dataTable thead .sorting_desc,
+table.dataTable thead .sorting_asc_disabled,
+table.dataTable thead .sorting_desc_disabled{
+
+    background-image:none !important;
+}
+
+/* Body */
+
+.table tbody td{
+    vertical-align:middle;
+}
+
+.table-hover tbody tr:hover td{
+    background:#fff8ef;
+}
+
+/* Login */
+
+.login{
+    background:#fff;
+    border-radius:8px;
+    box-shadow:0 3px 12px rgba(0,0,0,.15);
+    padding:30px;
+}
+
+/* Footer */
+
+.footer{
+    border-top:4px solid #F58220;
+}
+
+/* =========================================================
+   GLOBAL NAVBAR AND PAGE LAYOUT FIX
+   UIU LIBRARY MANAGEMENT SYSTEM
+   ========================================================= */
+
+/* ---------------------------------------------------------
+   1. PAGE RESET
+   --------------------------------------------------------- */
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+}
+
+body {
+    background: #f5f6fa;
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* Space for fixed top navigation */
+    padding-top: 60px !important;
+}
+
+
+/* ---------------------------------------------------------
+   2. FIXED TOP NAVBAR
+   --------------------------------------------------------- */
+
+.navbar.navbar-fixed-top {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+
+    width: 100% !important;
+
+    margin: 0 !important;
+
+    z-index: 9999 !important;
+}
+
+
+/* ---------------------------------------------------------
+   3. NAVBAR INNER AREA
+   --------------------------------------------------------- */
+
+.navbar.navbar-fixed-top .navbar-inner {
+    min-height: 60px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: none !important;
+
+    background: #F58220 !important;
+    background-image: none !important;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,.25) !important;
+}
+
+
+/* ---------------------------------------------------------
+   4. NAVBAR CONTAINER
+   --------------------------------------------------------- */
+
+.navbar.navbar-fixed-top .container {
+    min-height: 60px !important;
+}
+
+
+/* ---------------------------------------------------------
+   5. NAVIGATION MENU
+   --------------------------------------------------------- */
+
+.navbar.navbar-fixed-top .nav {
+    margin: 0 !important;
+}
+
+
+/* ---------------------------------------------------------
+   6. NAVIGATION LINKS
+   --------------------------------------------------------- */
+
+.navbar.navbar-fixed-top .nav > li > a {
+    color: #ffffff !important;
+
+    font-size: 16px !important;
+    font-weight: bold !important;
+
+    padding: 20px 20px !important;
+
+    line-height: 20px !important;
+
+    text-shadow: none !important;
+}
+
+
+/* ---------------------------------------------------------
+   7. HOVER
+   --------------------------------------------------------- */
+
+.navbar.navbar-fixed-top .nav > li > a:hover {
+    background: #d96a00 !important;
+    color: #ffffff !important;
+}
+
+
+/* ---------------------------------------------------------
+   8. ACTIVE MENU
+   --------------------------------------------------------- */
+
+.navbar.navbar-fixed-top .nav > .active > a,
+.navbar.navbar-fixed-top .nav > .active > a:hover {
+    background: #cc5f00 !important;
+    color: #ffffff !important;
+
+    box-shadow: none !important;
+}
+
+
+/* ---------------------------------------------------------
+   9. LOGOUT AREA
+   --------------------------------------------------------- */
+
+.navbar.navbar-fixed-top .pull-right {
+    margin-right: 0 !important;
+}
+
+
+.navbar.navbar-fixed-top .admin a {
+    color: #ffffff !important;
+
+    font-weight: bold !important;
+
+    padding: 20px !important;
+
+    line-height: 20px !important;
+
+    text-decoration: none !important;
+
+    text-shadow: none !important;
+}
+
+
+.navbar.navbar-fixed-top .admin a:hover {
+    background: #d96a00 !important;
+    color: #ffffff !important;
+}
+
+
+/* ---------------------------------------------------------
+   10. REMOVE UNWANTED GAP BELOW NAVBAR
+   --------------------------------------------------------- */
+
+.navbar.navbar-fixed-top + * {
+    margin-top: 0 !important;
+}
+
+
+/* ---------------------------------------------------------
+   11. MOBILE RESPONSIVE FIX
+   --------------------------------------------------------- */
+
+@media (max-width: 979px) {
+
+    body {
+        padding-top: 0 !important;
+    }
+
+    .navbar.navbar-fixed-top {
+        position: relative !important;
+        width: 100% !important;
+    }
+
+    .navbar.navbar-fixed-top .navbar-inner {
+        min-height: auto !important;
+    }
+
+}
+
+
+/* ---------------------------------------------------------
+   12. PAGE CONTENT SAFETY
+   --------------------------------------------------------- */
+
+.container {
+    box-sizing: border-box;
+}
+
+
+/* Prevent headings and alerts from being hidden */
+
+.margin-top {
+    margin-top: 20px !important;
+}
+
+
+/* ---------------------------------------------------------
+   13. CLEAR FIX
+   --------------------------------------------------------- */
+
+.clear {
+    clear: both;
+}
+

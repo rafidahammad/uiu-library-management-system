@@ -1,0 +1,1135 @@
+/* =========================================================
+   UIU LIBRARY - GLOBAL LAYOUT
+   LEFT SIDEBAR + RESPONSIVE CONTENT
+   ========================================================= */
+
+
+/* =========================================================
+   RESET
+   ========================================================= */
+
+html,
+body {
+
+    margin: 0 !important;
+
+    padding: 0 !important;
+
+    width: 100%;
+
+    max-width: 100%;
+
+}
+
+
+/* =========================================================
+   BODY / MAIN CONTENT
+   ========================================================= */
+
+body {
+
+    margin-left: 240px !important;
+
+    width: calc(100% - 240px) !important;
+
+    max-width: calc(100% - 240px) !important;
+
+    padding-top: 0 !important;
+
+    padding-bottom: 0 !important;
+
+    background: #f4f7fb !important;
+
+    color: #172033;
+
+    overflow-x: hidden !important;
+
+    font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Arial,
+        sans-serif;
+
+}
+
+
+/* =========================================================
+   COMMON BOOTSTRAP CONTAINER FIX
+   ========================================================= */
+
+/*
+   Bootstrap's old fixed widths can make the page extend
+   beyond the available area beside the sidebar.
+*/
+
+.container {
+
+    box-sizing: border-box !important;
+
+}
+
+
+/* Main Bootstrap containers */
+
+body > .container {
+
+    width: calc(100% - 40px) !important;
+
+    max-width: 1450px !important;
+
+    margin-left: auto !important;
+
+    margin-right: auto !important;
+
+}
+
+
+/* =========================================================
+   COMMON CONTENT WRAPPERS
+   ========================================================= */
+
+.library-dashboard,
+.books-management-page,
+.book-status-page,
+.books-page {
+
+    box-sizing: border-box !important;
+
+    width: calc(100% - 40px);
+
+    max-width: 1450px;
+
+    margin-left: auto;
+
+    margin-right: auto;
+
+}
+
+
+/* =========================================================
+   MARGIN TOP
+   ========================================================= */
+
+.margin-top {
+
+    margin-top: 20px !important;
+
+}
+
+
+/* =========================================================
+   BOOTSTRAP ROW FIX
+   ========================================================= */
+
+.row {
+
+    box-sizing: border-box;
+
+}
+
+
+/*
+   Prevent Bootstrap negative margins from creating
+   horizontal overflow.
+*/
+
+body .row {
+
+    max-width: 100%;
+
+}
+
+
+/* =========================================================
+   OLD HORIZONTAL NAVBAR COMPATIBILITY
+   ========================================================= */
+
+/*
+   These rules are kept only so older pages using
+   .nav-wrapper do not break.
+
+   New librarian pages should use .uiu-sidebar.
+*/
+
+.nav-wrapper {
+
+    position: fixed !important;
+
+    top: 0 !important;
+
+    left: 0 !important;
+
+    right: 0 !important;
+
+    width: 100% !important;
+
+    height: 68px !important;
+
+    z-index: 99999 !important;
+
+}
+
+
+/* Old navbar should use navy */
+
+.nav-wrapper,
+.nav-wrapper .navbar-inner {
+
+    background: #101828 !important;
+
+    background-image: none !important;
+
+}
+
+
+/* Old navbar inner */
+
+.nav-wrapper .navbar-inner {
+
+    height: 68px !important;
+
+    min-height: 68px !important;
+
+    border: none !important;
+
+    border-radius: 0 !important;
+
+    box-shadow: none !important;
+
+}
+
+
+/* Old navbar links */
+
+.nav-wrapper .nav > li > a {
+
+    color: #d5dbe5 !important;
+
+    background: transparent !important;
+
+    text-shadow: none !important;
+
+}
+
+
+/* Old navbar hover */
+
+.nav-wrapper .nav > li > a:hover,
+.nav-wrapper .nav > li > a:focus {
+
+    color: #ffffff !important;
+
+    background: #263449 !important;
+
+}
+
+
+/* =========================================================
+   NEW LEFT SIDEBAR
+   ========================================================= */
+
+.uiu-sidebar {
+
+    position: fixed !important;
+
+    top: 0 !important;
+
+    left: 0 !important;
+
+    bottom: 0 !important;
+
+    width: 240px !important;
+
+    height: 100vh !important;
+
+    z-index: 99999 !important;
+
+    margin: 0 !important;
+
+    padding: 0 !important;
+
+    background: #101828 !important;
+
+    border-right: 1px solid #202b3d !important;
+
+    box-shadow:
+        4px 0 20px
+        rgba(15, 23, 42, 0.16) !important;
+
+    overflow-x: hidden !important;
+
+    overflow-y: auto !important;
+
+}
+
+
+/* =========================================================
+   SIDEBAR SCROLLBAR
+   ========================================================= */
+
+.uiu-sidebar::-webkit-scrollbar {
+
+    width: 7px;
+
+}
+
+
+.uiu-sidebar::-webkit-scrollbar-track {
+
+    background: #0d1524;
+
+}
+
+
+.uiu-sidebar::-webkit-scrollbar-thumb {
+
+    background: #334155;
+
+    border-radius: 10px;
+
+}
+
+
+.uiu-sidebar::-webkit-scrollbar-thumb:hover {
+
+    background: #475569;
+
+}
+
+
+/* =========================================================
+   SIDEBAR BRAND
+   ========================================================= */
+
+.uiu-sidebar-brand {
+
+    min-height: 82px !important;
+
+    height: 82px !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    padding: 0 20px !important;
+
+    color: #ffffff !important;
+
+    background: #101828 !important;
+
+    border-bottom: 1px solid #202b3d !important;
+
+    font-size: 18px !important;
+
+    font-weight: 700 !important;
+
+    line-height: 1.25 !important;
+
+    text-decoration: none !important;
+
+    text-shadow: none !important;
+
+    box-sizing: border-box !important;
+
+}
+
+
+.uiu-sidebar-brand:hover,
+.uiu-sidebar-brand:focus {
+
+    color: #ffffff !important;
+
+    background: #101828 !important;
+
+    text-decoration: none !important;
+
+}
+
+
+/* =========================================================
+   SIDEBAR MENU
+   ========================================================= */
+
+.uiu-sidebar-menu {
+
+    width: 100% !important;
+
+    margin: 0 !important;
+
+    padding: 0 10px 12px !important;
+
+    list-style: none !important;
+
+    box-sizing: border-box !important;
+
+}
+
+
+.uiu-sidebar-menu li {
+
+    width: 100% !important;
+
+    margin: 3px 0 !important;
+
+    padding: 0 !important;
+
+    list-style: none !important;
+
+}
+
+
+.uiu-sidebar-menu li a {
+
+    position: relative !important;
+
+    width: 100% !important;
+
+    min-height: 44px !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    gap: 12px !important;
+
+    padding: 0 13px !important;
+
+    color: #cbd5e1 !important;
+
+    background: transparent !important;
+
+    border: none !important;
+
+    border-radius: 9px !important;
+
+    font-size: 13px !important;
+
+    font-weight: 600 !important;
+
+    line-height: 1.2 !important;
+
+    text-decoration: none !important;
+
+    text-shadow: none !important;
+
+    box-sizing: border-box !important;
+
+    transition:
+        color .18s ease,
+        background .18s ease,
+        transform .18s ease;
+
+}
+
+
+.uiu-sidebar-menu li a:hover,
+.uiu-sidebar-menu li a:focus {
+
+    color: #ffffff !important;
+
+    background: #1d2939 !important;
+
+    text-decoration: none !important;
+
+    transform: translateX(2px);
+
+}
+
+
+.uiu-sidebar-menu li a i {
+
+    width: 20px !important;
+
+    min-width: 20px !important;
+
+    margin: 0 !important;
+
+    color: #94a3b8 !important;
+
+    font-size: 15px !important;
+
+    text-align: center !important;
+
+}
+
+
+.uiu-sidebar-menu li a:hover i,
+.uiu-sidebar-menu li a:focus i {
+
+    color: #f97316 !important;
+
+}
+
+
+/* Active */
+
+.uiu-sidebar-menu li.active a,
+.uiu-sidebar-menu li.active a:hover,
+.uiu-sidebar-menu li.active a:focus {
+
+    color: #ffffff !important;
+
+    background: #f97316 !important;
+
+    transform: none !important;
+
+    box-shadow:
+        0 5px 14px
+        rgba(249, 115, 22, 0.22) !important;
+
+}
+
+
+.uiu-sidebar-menu li.active a i {
+
+    color: #ffffff !important;
+
+}
+
+
+/* =========================================================
+   SIDEBAR BADGE
+   ========================================================= */
+
+.uiu-sidebar-menu .badge {
+
+    min-width: 20px !important;
+
+    height: 20px !important;
+
+    display: inline-flex !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+
+    margin-left: auto !important;
+
+    padding: 0 5px !important;
+
+    color: #ffffff !important;
+
+    background: #ef4444 !important;
+
+    border: 2px solid #101828 !important;
+
+    border-radius: 20px !important;
+
+    font-size: 9px !important;
+
+    font-weight: 700 !important;
+
+    line-height: 16px !important;
+
+    text-shadow: none !important;
+
+}
+
+
+/* =========================================================
+   SIDEBAR BOTTOM
+   ========================================================= */
+
+.uiu-sidebar-bottom {
+
+    width: 100% !important;
+
+    margin-top: auto !important;
+
+    padding: 12px 10px 16px !important;
+
+    border-top: 1px solid #202b3d !important;
+
+    box-sizing: border-box !important;
+
+}
+
+
+/* =========================================================
+   SIDEBAR USER
+   ========================================================= */
+
+.uiu-sidebar-user {
+
+    width: 100% !important;
+
+    margin: 0 0 10px !important;
+
+    padding: 12px !important;
+
+    background: #172235 !important;
+
+    border: 1px solid #243044 !important;
+
+    border-radius: 10px !important;
+
+    box-sizing: border-box !important;
+
+}
+
+
+.uiu-sidebar-user-label {
+
+    margin-bottom: 4px !important;
+
+    color: #7f8da3 !important;
+
+    font-size: 9px !important;
+
+    font-weight: 700 !important;
+
+    text-transform: uppercase !important;
+
+    letter-spacing: .8px !important;
+
+}
+
+
+.uiu-sidebar-user-name {
+
+    max-width: 100% !important;
+
+    overflow: hidden !important;
+
+    color: #ffffff !important;
+
+    font-size: 13px !important;
+
+    font-weight: 600 !important;
+
+    text-overflow: ellipsis !important;
+
+    white-space: nowrap !important;
+
+}
+
+
+/* =========================================================
+   SIDEBAR SEARCH
+   ========================================================= */
+
+.uiu-sidebar-search {
+
+    width: 100% !important;
+
+    min-height: 44px !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    gap: 12px !important;
+
+    padding: 0 13px !important;
+
+    color: #cbd5e1 !important;
+
+    background: #172235 !important;
+
+    border-radius: 9px !important;
+
+    font-size: 13px !important;
+
+    font-weight: 600 !important;
+
+    text-decoration: none !important;
+
+    box-sizing: border-box !important;
+
+}
+
+
+.uiu-sidebar-search:hover,
+.uiu-sidebar-search:focus {
+
+    color: #ffffff !important;
+
+    background: #243044 !important;
+
+    text-decoration: none !important;
+
+}
+
+
+.uiu-sidebar-search i {
+
+    width: 20px !important;
+
+    min-width: 20px !important;
+
+    color: #f97316 !important;
+
+    font-size: 15px !important;
+
+    text-align: center !important;
+
+}
+
+
+/* =========================================================
+   SIDEBAR LOGOUT
+   ========================================================= */
+
+.uiu-sidebar-logout {
+
+    width: 100% !important;
+
+    min-height: 44px !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    gap: 12px !important;
+
+    margin-top: 6px !important;
+
+    padding: 0 13px !important;
+
+    color: #cbd5e1 !important;
+
+    background: transparent !important;
+
+    border-radius: 9px !important;
+
+    font-size: 13px !important;
+
+    font-weight: 600 !important;
+
+    text-decoration: none !important;
+
+    box-sizing: border-box !important;
+
+}
+
+
+.uiu-sidebar-logout:hover,
+.uiu-sidebar-logout:focus {
+
+    color: #ffffff !important;
+
+    background: #7f1d1d !important;
+
+    text-decoration: none !important;
+
+}
+
+
+.uiu-sidebar-logout i {
+
+    width: 20px !important;
+
+    min-width: 20px !important;
+
+    color: #f97316 !important;
+
+    font-size: 15px !important;
+
+    text-align: center !important;
+
+}
+
+
+.uiu-sidebar-logout:hover i,
+.uiu-sidebar-logout:focus i {
+
+    color: #ffffff !important;
+
+}
+
+
+/* =========================================================
+   DASHBOARD CONTENT
+   ========================================================= */
+
+.library-dashboard {
+
+    position: relative;
+
+    z-index: 1;
+
+}
+
+
+/* =========================================================
+   FULL WIDTH TABLE WRAPPERS
+   ========================================================= */
+
+.books-table-wrapper,
+.books-table-card,
+.books-table-panel,
+.status-books-table-wrapper,
+.dataTables_wrapper,
+.dataTables_scroll {
+
+    box-sizing: border-box !important;
+
+    max-width: 100% !important;
+
+}
+
+
+/* =========================================================
+   TABLE OVERFLOW
+   ========================================================= */
+
+.books-table-wrapper,
+.books-table-card,
+.books-table-panel,
+.status-books-table-wrapper,
+.dataTables_scroll {
+
+    overflow-x: auto !important;
+
+    overflow-y: visible !important;
+
+}
+
+
+/* =========================================================
+   TABLE SAFETY
+   ========================================================= */
+
+table {
+
+    max-width: 100%;
+
+}
+
+
+table th,
+table td {
+
+    box-sizing: border-box;
+
+}
+
+
+/* =========================================================
+   GENERIC IMAGE SAFETY
+   ========================================================= */
+
+img {
+
+    max-width: 100%;
+
+}
+
+
+/* =========================================================
+   MODAL SAFETY
+   ========================================================= */
+
+.modal {
+
+    z-index: 100000 !important;
+
+}
+
+
+.modal-backdrop {
+
+    z-index: 99999 !important;
+
+}
+
+
+/* =========================================================
+   MOBILE SIDEBAR
+   ========================================================= */
+
+.uiu-sidebar-toggle {
+
+    display: none;
+
+    position: fixed;
+
+    top: 10px;
+
+    left: 10px;
+
+    width: 40px;
+
+    height: 40px;
+
+    z-index: 100001;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-direction: column;
+
+    gap: 4px;
+
+    margin: 0;
+
+    padding: 0;
+
+    background: #101828;
+
+    border: 1px solid #334155;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+}
+
+
+.uiu-sidebar-toggle span {
+
+    width: 19px;
+
+    height: 2px;
+
+    background: #ffffff;
+
+    border-radius: 2px;
+
+}
+
+
+/* =========================================================
+   SIDEBAR OVERLAY
+   ========================================================= */
+
+.uiu-sidebar-overlay {
+
+    display: none;
+
+    position: fixed;
+
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+
+    z-index: 99998;
+
+    background:
+        rgba(15, 23, 42, 0.45);
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+    .uiu-sidebar {
+
+        width: 220px !important;
+
+    }
+
+
+    body {
+
+        margin-left: 220px !important;
+
+        width: calc(100% - 220px) !important;
+
+        max-width: calc(100% - 220px) !important;
+
+    }
+
+
+    body > .container {
+
+        width: calc(100% - 30px) !important;
+
+        max-width: none !important;
+
+    }
+
+
+    .library-dashboard,
+    .books-management-page,
+    .book-status-page,
+    .books-page {
+
+        width: calc(100% - 30px);
+
+        max-width: none;
+
+    }
+
+
+    .uiu-sidebar-brand {
+
+        font-size: 17px !important;
+
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+    html,
+    body {
+
+        width: 100% !important;
+
+        max-width: 100% !important;
+
+    }
+
+
+    body {
+
+        margin-left: 0 !important;
+
+        width: 100% !important;
+
+        max-width: 100% !important;
+
+        padding-top: 60px !important;
+
+        overflow-x: hidden !important;
+
+    }
+
+
+    body > .container {
+
+        width: 92% !important;
+
+        max-width: 92% !important;
+
+        margin-left: auto !important;
+
+        margin-right: auto !important;
+
+    }
+
+
+    .library-dashboard,
+    .books-management-page,
+    .book-status-page,
+    .books-page {
+
+        width: 92% !important;
+
+        max-width: 92% !important;
+
+        margin-left: auto !important;
+
+        margin-right: auto !important;
+
+    }
+
+
+    /* -----------------------------------------------------
+       SIDEBAR
+    ----------------------------------------------------- */
+
+    .uiu-sidebar {
+
+        width: 245px !important;
+
+        transform: translateX(-100%);
+
+        transition:
+            transform .25s ease;
+
+    }
+
+
+    .uiu-sidebar.open {
+
+        transform: translateX(0);
+
+    }
+
+
+    .uiu-sidebar-toggle {
+
+        display: flex;
+
+    }
+
+
+    .uiu-sidebar-overlay.show {
+
+        display: block;
+
+    }
+
+
+    /* -----------------------------------------------------
+       OLD NAVBAR
+    ----------------------------------------------------- */
+
+    .nav-wrapper {
+
+        position: relative !important;
+
+        height: auto !important;
+
+    }
+
+
+    /* -----------------------------------------------------
+       TABLES
+    ----------------------------------------------------- */
+
+    .books-table-wrapper,
+    .books-table-card,
+    .books-table-panel,
+    .status-books-table-wrapper,
+    .dataTables_scroll {
+
+        width: 100% !important;
+
+        max-width: 100% !important;
+
+        overflow-x: auto !important;
+
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    body > .container {
+
+        width: 94% !important;
+
+        max-width: 94% !important;
+
+    }
+
+
+    .library-dashboard,
+    .books-management-page,
+    .book-status-page,
+    .books-page {
+
+        width: 94% !important;
+
+        max-width: 94% !important;
+
+    }
+
+
+    .uiu-sidebar {
+
+        width: 230px !important;
+
+    }
+
+}
