@@ -1,0 +1,37 @@
+digraph LibraryHubERD {
+  graph [rankdir=LR, bgcolor="white", pad="0.3", nodesep="0.45", ranksep="0.8", fontname="Arial"];
+  node [shape=plain, fontname="Arial"];
+  edge [color="#555555", penwidth=1.2, fontname="Arial", fontsize=9];
+
+  category [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#FFF3E6"><TR><TD><B>CATEGORY</B></TD></TR><TR><TD ALIGN="LEFT">PK category_id</TD></TR><TR><TD ALIGN="LEFT">classname</TD></TR></TABLE>>];
+  type [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#FFF3E6"><TR><TD><B>TYPE</B></TD></TR><TR><TD ALIGN="LEFT">PK id</TD></TR><TR><TD ALIGN="LEFT">borrowertype</TD></TR></TABLE>>];
+  users [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#EAF4FF"><TR><TD><B>USERS</B></TD></TR><TR><TD ALIGN="LEFT">PK user_id</TD></TR><TR><TD ALIGN="LEFT">username (UNIQUE)</TD></TR><TR><TD ALIGN="LEFT">password</TD></TR></TABLE>>];
+  member [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#EAF4FF"><TR><TD><B>MEMBER</B></TD></TR><TR><TD ALIGN="LEFT">PK member_id</TD></TR><TR><TD ALIGN="LEFT">firstname, lastname</TD></TR><TR><TD ALIGN="LEFT">gender, address, contact</TD></TR><TR><TD ALIGN="LEFT">FK type_id</TD></TR><TR><TD ALIGN="LEFT">year_level, status</TD></TR></TABLE>>];
+  book [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#EAF4FF"><TR><TD><B>BOOK</B></TD></TR><TR><TD ALIGN="LEFT">PK book_id</TD></TR><TR><TD ALIGN="LEFT">book_title, author</TD></TR><TR><TD ALIGN="LEFT">FK category_id</TD></TR><TR><TD ALIGN="LEFT">book_copies, ISBN</TD></TR><TR><TD ALIGN="LEFT">publisher_name, dates, status</TD></TR></TABLE>>];
+  borrow [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#EAF4FF"><TR><TD><B>BORROW</B></TD></TR><TR><TD ALIGN="LEFT">PK borrow_id</TD></TR><TR><TD ALIGN="LEFT">FK member_id</TD></TR><TR><TD ALIGN="LEFT">date_borrow</TD></TR><TR><TD ALIGN="LEFT">due_date</TD></TR></TABLE>>];
+  borrowdetails [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#EAF4FF"><TR><TD><B>BORROWDETAILS</B></TD></TR><TR><TD ALIGN="LEFT">PK borrow_details_id</TD></TR><TR><TD ALIGN="LEFT">FK borrow_id</TD></TR><TR><TD ALIGN="LEFT">FK book_id</TD></TR><TR><TD ALIGN="LEFT">borrow_status</TD></TR><TR><TD ALIGN="LEFT">date_return</TD></TR></TABLE>>];
+  student_accounts [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#F0F9EE"><TR><TD><B>STUDENT_ACCOUNTS</B></TD></TR><TR><TD ALIGN="LEFT">PK student_account_id</TD></TR><TR><TD ALIGN="LEFT">FK member_id (UNIQUE)</TD></TR><TR><TD ALIGN="LEFT">username (UNIQUE)</TD></TR><TR><TD ALIGN="LEFT">password</TD></TR></TABLE>>];
+  requisition [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#F0F9EE"><TR><TD><B>BOOK_REQUISITION</B></TD></TR><TR><TD ALIGN="LEFT">PK requisition_id</TD></TR><TR><TD ALIGN="LEFT">FK member_id</TD></TR><TR><TD ALIGN="LEFT">book_title, author, ISBN</TD></TR><TR><TD ALIGN="LEFT">reason, request_date</TD></TR><TR><TD ALIGN="LEFT">status, librarian_note</TD></TR></TABLE>>];
+  fines [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#FFF0F0"><TR><TD><B>FINES</B></TD></TR><TR><TD ALIGN="LEFT">PK fine_id</TD></TR><TR><TD ALIGN="LEFT">FK member_id</TD></TR><TR><TD ALIGN="LEFT">FK borrow_details_id (UNIQUE)</TD></TR><TR><TD ALIGN="LEFT">overdue_days, fine_per_day</TD></TR><TR><TD ALIGN="LEFT">total_fine, payment_status</TD></TR></TABLE>>];
+  favorites [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#F0F9EE"><TR><TD><B>LIBRARY_FAVORITES</B></TD></TR><TR><TD ALIGN="LEFT">PK favorite_id</TD></TR><TR><TD ALIGN="LEFT">FK member_id</TD></TR><TR><TD ALIGN="LEFT">FK book_id</TD></TR><TR><TD ALIGN="LEFT">UNIQUE(member_id, book_id)</TD></TR></TABLE>>];
+  reviews [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#F0F9EE"><TR><TD><B>LIBRARY_REVIEWS</B></TD></TR><TR><TD ALIGN="LEFT">PK review_id</TD></TR><TR><TD ALIGN="LEFT">FK member_id, book_id</TD></TR><TR><TD ALIGN="LEFT">FK borrow_details_id (UNIQUE)</TD></TR><TR><TD ALIGN="LEFT">rating 1..5, review</TD></TR></TABLE>>];
+  notifications [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#F0F9EE"><TR><TD><B>LIBRARY_NOTIFICATIONS</B></TD></TR><TR><TD ALIGN="LEFT">PK notification_id</TD></TR><TR><TD ALIGN="LEFT">recipient_type, recipient_id</TD></TR><TR><TD ALIGN="LEFT">title, message, link</TD></TR><TR><TD ALIGN="LEFT">is_read, created_at</TD></TR></TABLE>>];
+  legacy [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" BGCOLOR="#EEEEEE"><TR><TD><B>STUDENTS (LEGACY)</B></TD></TR><TR><TD ALIGN="LEFT">PK student_id</TD></TR><TR><TD ALIGN="LEFT">student_no, password, profile...</TD></TR><TR><TD ALIGN="LEFT">Not used by active UIU portal</TD></TR></TABLE>>];
+
+  type -> member [label="1 : N"];
+  category -> book [label="1 : N"];
+  member -> student_accounts [label="1 : 0..1"];
+  member -> borrow [label="1 : N"];
+  borrow -> borrowdetails [label="1 : N"];
+  book -> borrowdetails [label="1 : N"];
+  member -> requisition [label="1 : N"];
+  member -> fines [label="1 : N"];
+  borrowdetails -> fines [label="1 : 0..1"];
+  member -> favorites [label="1 : N"];
+  book -> favorites [label="1 : N"];
+  member -> reviews [label="1 : N"];
+  book -> reviews [label="1 : N"];
+  borrowdetails -> reviews [label="1 : 0..1"];
+  users -> notifications [label="1 : N (librarian)", style=dashed];
+  member -> notifications [label="1 : N (student)", style=dashed];
+}
